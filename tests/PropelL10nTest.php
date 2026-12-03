@@ -1,6 +1,6 @@
 <?php
 
-use Gautrot\Propel\Behavior\L10n\PropelL10n;
+use Propel\Behavior\L10n\PropelL10n;
 use PHPUnit\Framework\TestCase;
 
 /**

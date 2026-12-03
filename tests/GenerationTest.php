@@ -1,11 +1,11 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\L10n\Tests;
+namespace Propel\Behavior\L10n\Tests;
 
 use CoverageArticle;
 use CoverageArticleQuery;
 use Exception;
-use Gautrot\Propel\Behavior\L10n\PropelL10n;
+use Propel\Behavior\L10n\PropelL10n;
 use PHPUnit\Framework\TestCase;
 
 /**

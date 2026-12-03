@@ -1,6 +1,6 @@
 <?php
 
-use Gautrot\Propel\Behavior\L10n\QueryValidator;
+use Propel\Behavior\L10n\QueryValidator;
 use PHPUnit\Framework\TestCase;
 use Propel\Runtime\ActiveQuery\Criteria;
 

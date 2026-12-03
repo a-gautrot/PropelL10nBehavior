@@ -1,9 +1,9 @@
 <?php
 
-use Gautrot\Propel\Behavior\L10n\L10nBehavior;
-use Gautrot\Propel\Behavior\L10n\L10nBehaviorObjectBuilderModifier;
-use Gautrot\Propel\Behavior\L10n\L10nBehaviorQueryBuilderModifier;
-use Gautrot\Propel\Behavior\L10n\PropelL10n;
+use Propel\Behavior\L10n\L10nBehavior;
+use Propel\Behavior\L10n\L10nBehaviorObjectBuilderModifier;
+use Propel\Behavior\L10n\L10nBehaviorQueryBuilderModifier;
+use Propel\Behavior\L10n\PropelL10n;
 use PHPUnit\Framework\TestCase;
 use Propel\Generator\Behavior\I18n\I18nBehavior;
 use Propel\Generator\Model\Table;

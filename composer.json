@@ -21,7 +21,7 @@
   ],
   "autoload": {
     "psr-4": {
-      "Gautrot\\Propel\\Behavior\\L10n\\": "src"
+      "Propel\\Behavior\\L10n\\": "src"
     }
   },
   "require": {
@@ -48,7 +48,7 @@
   },
   "extra": {
     "name": "l10n",
-    "class": "\\Gautrot\\Propel\\Behavior\\L10n\\L10nBehavior",
+    "class": "\\Propel\\Behavior\\L10n\\L10nBehavior",
     "branch-alias": {
       "dev-main": "1.0.x-dev"
     }

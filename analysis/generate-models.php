@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-use Gautrot\Propel\Behavior\L10n\Tests\GenerationTest;
-use Gautrot\Propel\Behavior\L10n\Tests\Model\BookQueryTest;
-use Gautrot\Propel\Behavior\L10n\Tests\Model\LocaleParameterTest;
-use Gautrot\Propel\Behavior\L10n\Tests\Model\ProductTest;
+use Propel\Behavior\L10n\Tests\GenerationTest;
+use Propel\Behavior\L10n\Tests\Model\BookQueryTest;
+use Propel\Behavior\L10n\Tests\Model\LocaleParameterTest;
+use Propel\Behavior\L10n\Tests\Model\ProductTest;
 use Propel\Runtime\ActiveRecord\ActiveRecordInterface;
 
 require_once dirname(__DIR__) . '/tests/bootstrap.php';
