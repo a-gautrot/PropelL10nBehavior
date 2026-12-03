@@ -1,7 +1,7 @@
 <?php
 
-use Gautrot\Propel\Behavior\L10n\PropelL10n;
-use Gautrot\Propel\Behavior\L10n\Tests\SchemaBuilder;
+use Propel\Behavior\L10n\PropelL10n;
+use Propel\Behavior\L10n\Tests\SchemaBuilder;
 use PHPUnit\Framework\TestCase;
 use Propel\Runtime\ActiveQuery\Criteria;
 

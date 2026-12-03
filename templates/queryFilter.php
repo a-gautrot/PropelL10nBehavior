@@ -22,7 +22,7 @@ echo <<<PHP
  */
 public function filterBy$columnPhpName(\$$columnName, ?string \$comparison = null, ?string \$$localeVariableName = null): $queryClass
 {
-    \$comparison = \\Gautrot\\Propel\\Behavior\\L10n\\QueryValidator::comparison(\$comparison);
+    \$comparison = \\Propel\\Behavior\\L10n\\QueryValidator::comparison(\$comparison);
 
     if (\$$localeVariableName === null) {
         \$$localeVariableName = \$this->resolveLocale(\$$localeVariableName);

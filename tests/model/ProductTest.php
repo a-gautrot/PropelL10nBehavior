@@ -1,9 +1,9 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\L10n\Tests\Model;
+namespace Propel\Behavior\L10n\Tests\Model;
 
-use Gautrot\Propel\Behavior\L10n\PropelL10n;
-use Gautrot\Propel\Behavior\L10n\Tests\SchemaBuilder;
+use Propel\Behavior\L10n\PropelL10n;
+use Propel\Behavior\L10n\Tests\SchemaBuilder;
 use Map\ProductTableMap;
 use PHPUnit\Framework\TestCase;
 use Product;

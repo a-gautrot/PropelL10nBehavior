@@ -1,12 +1,12 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\L10n\Tests\Model;
+namespace Propel\Behavior\L10n\Tests\Model;
 
 use CultureAliasArticle;
 use CultureAliasArticleQuery;
-use Gautrot\Propel\Behavior\L10n\PropelL10n;
+use Propel\Behavior\L10n\PropelL10n;
 use PHPUnit\Framework\TestCase;
-use Gautrot\Propel\Behavior\L10n\Tests\SchemaBuilder;
+use Propel\Behavior\L10n\Tests\SchemaBuilder;
 use Exception;
 use ReflectionException;
 use ReflectionMethod;

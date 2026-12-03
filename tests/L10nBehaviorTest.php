@@ -1,9 +1,9 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\L10n\Tests;
+namespace Propel\Behavior\L10n\Tests;
 
-use Gautrot\Propel\Behavior\L10n\L10nBehavior;
-use Gautrot\Propel\Behavior\L10n\PropelL10n;
+use Propel\Behavior\L10n\L10nBehavior;
+use Propel\Behavior\L10n\PropelL10n;
 use InvalidArgumentException;
 use PHPUnit\Framework\TestCase;
 

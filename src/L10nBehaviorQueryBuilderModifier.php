@@ -1,6 +1,6 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\L10n;
+namespace Propel\Behavior\L10n;
 
 use LogicException;
 use Override;

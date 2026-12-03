@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Gautrot\Propel\Behavior\L10n\Tests;
+namespace Propel\Behavior\L10n\Tests;
 
 use DOMDocument;
 use InvalidArgumentException;

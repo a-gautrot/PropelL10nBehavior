@@ -1,12 +1,12 @@
 <?php
 
-namespace Gautrot\Propel\Behavior\L10n\Tests\Model;
+namespace Propel\Behavior\L10n\Tests\Model;
 
 use Book;
 use BookI18nQuery;
 use BookQuery;
-use Gautrot\Propel\Behavior\L10n\PropelL10n;
-use Gautrot\Propel\Behavior\L10n\Tests\SchemaBuilder;
+use Propel\Behavior\L10n\PropelL10n;
+use Propel\Behavior\L10n\Tests\SchemaBuilder;
 use Map\BookTableMap;
 use PHPUnit\Framework\TestCase;
 use Propel\Runtime\Exception\PropelException;
